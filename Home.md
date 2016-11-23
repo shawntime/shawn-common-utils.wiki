@@ -1,1 +1,1 @@
-Welcome to the shawn-common-utils wiki!
+[https://github.com/shawntime/shawn-common-utils/wiki/Java%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E4%B8%89%E7%A7%8D%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%A1%88](https://github.com/shawntime/shawn-common-utils/wiki/Java%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E4%B8%89%E7%A7%8D%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%A1%88)
